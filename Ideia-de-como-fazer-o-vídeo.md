@@ -1,5 +1,3 @@
-# NÃO REMOVER
-
 # (Assunto) - Nível
 
 ## Roteiro
